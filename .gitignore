@@ -45,3 +45,6 @@ Listings/
 *.lst
 *.m51
 *.build_log.htm
+
+# WorkBuddy 工作区数据（会话记忆 / 日志）
+.workbuddy/
