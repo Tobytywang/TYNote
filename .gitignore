@@ -34,3 +34,14 @@ node_modules/
 
 # NanoAgent
 .nano_agent/
+
+# Keil uVision build artifacts (study/study_msc)
+Objects/
+Listings/
+*.uvopt
+*.uvgui.*
+*.hex
+*.obj
+*.lst
+*.m51
+*.build_log.htm

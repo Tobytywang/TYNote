@@ -26,6 +26,11 @@ TYNote/
 │   └── lib/         # 第三方库（不要修改）
 ├── .github/         # GitHub 配置
 │   └── workflows/   # CI/CD 工作流
+├── study/           # 学习代码归档（已从 TYStudy 并入，不参与 Jekyll 构建）
+│   ├── study_msc/      # C51 单片机例程（Keil 工程）
+│   ├── study-composer/ # PHP Composer + Macaw 路由
+│   ├── study-jquery/   # jQuery 选择器演示
+│   └── study-ajax/     # 占位，暂无内容
 ├── Gemfile          # Ruby 依赖
 └── index.html       # 首页
 ```
