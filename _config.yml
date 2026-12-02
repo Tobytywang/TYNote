@@ -109,6 +109,7 @@ exclude:
   - "*.gemspec"
   - docs
   - tools
+  - study # 学习代码归档，不参与 Jekyll 构建
   - README.md
   - LICENSE
   - purgecss.js
